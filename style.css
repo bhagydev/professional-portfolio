@@ -21,12 +21,12 @@ body {
     background:
         radial-gradient(
             circle at 10% 10%,
-            #102650,
+            #102650 0%,
             transparent 35%
         ),
         radial-gradient(
             circle at 90% 80%,
-            #21134d,
+            #21134d 0%,
             transparent 35%
         ),
         #050816;
@@ -96,6 +96,9 @@ body {
 
     transition: 0.3s ease;
 }
+
+
+/* Animated Underline */
 
 .nav-links a::after {
     content: '';
@@ -233,7 +236,7 @@ body {
 }
 
 
-/* Description */
+/* Professional Description */
 
 .hero-content p {
     max-width: 550px;
@@ -272,6 +275,9 @@ body {
     transition: 0.3s ease;
 }
 
+
+/* Primary Button */
+
 .primary-btn {
     background: linear-gradient(
         135deg, #2563eb, #7c3aed
@@ -280,16 +286,25 @@ body {
     box-shadow: 0 10px 30px #2563eb44;
 }
 
+
+/* Secondary Button */
+
 .secondary-btn {
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid #60a5fa66;
 }
+
+
+/* Button Hover Effects */
 
 .primary-btn:hover,
 .secondary-btn:hover {
     transform: translateY(-4px);
     box-shadow: 0 15px 35px #2563eb44;
 }
+
+
+/* Hero Tagline */
 
 .hero-tagline {
     margin-top: 40px;
@@ -403,7 +418,244 @@ body {
 }
 
 
-/* Keyboard Accessibility */
+/* ==========================================
+   NEW SECTION - ABOUT ME
+========================================== */
+
+.about-section {
+    max-width: 1250px;
+    margin: auto;
+    padding: 90px 40px;
+}
+
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-label {
+    color: #38bdf8;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.section-heading h2 span {
+    color: #60a5fa;
+}
+
+
+/* Gradient Heading Line */
+
+.heading-line {
+    width: 60px;
+    height: 3px;
+    margin: 15px auto;
+
+    background: linear-gradient(
+        90deg, #38bdf8, #7c3aed
+    );
+
+    border-radius: 10px;
+}
+
+.section-heading p {
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   ABOUT GRID LAYOUT
+========================= */
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.2fr) minmax(0, 1fr);
+
+    gap: 25px;
+}
+
+
+/* Glass Card Design */
+
+.about-card {
+    padding: 30px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.05),
+        rgba(255, 255, 255, 0.02)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px #00000022;
+
+    transition: 0.3s ease;
+}
+
+
+/* Card Hover Effect */
+
+.about-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #60a5fa66;
+
+    box-shadow: 0 15px 35px #2563eb22;
+}
+
+
+/* Card Labels */
+
+.card-label {
+    color: #60a5fa;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   INTRODUCTION CARD
+========================= */
+
+.introduction-card h3 {
+    font-size: 26px;
+    margin: 15px 0 20px;
+}
+
+.introduction-card p {
+    color: #a1aec4;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.introduction-card h4 {
+    font-size: 16px;
+    margin: 25px 0 15px;
+}
+
+
+/* =========================
+   INFORMATION CARDS
+========================= */
+
+.about-info {
+    display: grid;
+    gap: 18px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+}
+
+
+/* Information Icons */
+
+.info-icon {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #60a5fa;
+    font-size: 26px;
+
+    background: #2563eb20;
+
+    border: 1px solid #60a5fa33;
+    border-radius: 12px;
+}
+
+
+/* Information Titles */
+
+.info-card h4 {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+.info-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   LANGUAGE AND STRENGTH TAGS
+========================= */
+
+.about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.about-tags span {
+    padding: 9px 15px;
+
+    background: #2563eb15;
+
+    border: 1px solid #60a5fa33;
+    border-radius: 8px;
+
+    color: #bfdbfe;
+    font-size: 13px;
+
+    transition: 0.3s ease;
+}
+
+
+/* Tag Hover Effect */
+
+.about-tags span:hover {
+    background: #2563eb33;
+    border-color: #60a5fa;
+}
+
+
+/* =========================
+   PERSONAL STRENGTHS
+========================= */
+
+.strengths-card {
+    margin-top: 25px;
+}
+
+.strengths-card h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   KEYBOARD ACCESSIBILITY
+========================= */
 
 a:focus-visible {
     outline: 2px solid #38bdf8;
@@ -411,11 +663,13 @@ a:focus-visible {
 }
 
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
+/* ==========================================
+   RESPONSIVE DESIGN - TABLET
+========================================== */
 
 @media (max-width: 900px) {
+
+    /* Hero Section */
 
     .hero {
         flex-direction: column;
@@ -435,10 +689,34 @@ a:focus-visible {
     .hero-visual {
         width: min(320px, 85vw);
     }
+
+
+    /* About Me Section */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section {
+        padding: 60px 25px;
+    }
 }
 
 
+/* ==========================================
+   RESPONSIVE DESIGN - MOBILE
+========================================== */
+
 @media (max-width: 768px) {
+
+    html {
+        scroll-padding-top: 25px;
+    }
+
+    .header {
+        position: relative;
+        top: 0;
+    }
 
     .navbar {
         flex-wrap: wrap;
@@ -470,7 +748,39 @@ a:focus-visible {
 }
 
 
-/* Reduced Motion Accessibility */
+@media (max-width: 600px) {
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .about-card {
+        padding: 20px;
+    }
+
+    .introduction-card p {
+        font-size: 14px;
+    }
+
+    .info-card h4 {
+        font-size: 14px;
+    }
+
+    .info-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+    }
+
+    .about-tags span {
+        font-size: 12px;
+    }
+}
+
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -484,7 +794,8 @@ a:focus-visible {
 
     .contact-btn:hover,
     .primary-btn:hover,
-    .secondary-btn:hover {
+    .secondary-btn:hover,
+    .about-card:hover {
         transform: none;
     }
 }
