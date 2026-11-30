@@ -1,4 +1,4 @@
- /* =========================
+/* =========================
    GLOBAL STYLES
 ========================= */
 
@@ -98,7 +98,7 @@ body {
 }
 
 
-/* Animated Underline */
+/* Navigation Underline Effect */
 
 .nav-links a::after {
     content: '';
@@ -300,6 +300,7 @@ body {
 .primary-btn:hover,
 .secondary-btn:hover {
     transform: translateY(-4px);
+
     box-shadow: 0 15px 35px #2563eb44;
 }
 
@@ -327,9 +328,6 @@ body {
 
     flex-shrink: 0;
 }
-
-
-/* Common Circle Style */
 
 .circle {
     position: absolute;
@@ -418,19 +416,8 @@ body {
 }
 
 
-/* ==========================================
-   NEW SECTION - ABOUT ME
-========================================== */
-
-.about-section {
-    max-width: 1250px;
-    margin: auto;
-    padding: 90px 40px;
-}
-
-
 /* =========================
-   SECTION HEADING
+   COMMON SECTION HEADINGS
 ========================= */
 
 .section-heading {
@@ -460,6 +447,7 @@ body {
 .heading-line {
     width: 60px;
     height: 3px;
+
     margin: 15px auto;
 
     background: linear-gradient(
@@ -477,8 +465,17 @@ body {
 
 
 /* =========================
-   ABOUT GRID LAYOUT
+   ABOUT ME SECTION
 ========================= */
+
+.about-section {
+    max-width: 1250px;
+    margin: auto;
+    padding: 90px 40px;
+}
+
+
+/* About Grid Layout */
 
 .about-grid {
     display: grid;
@@ -509,9 +506,6 @@ body {
     transition: 0.3s ease;
 }
 
-
-/* Card Hover Effect */
-
 .about-card:hover {
     transform: translateY(-4px);
 
@@ -521,7 +515,7 @@ body {
 }
 
 
-/* Card Labels */
+/* Common Card Labels */
 
 .card-label {
     color: #60a5fa;
@@ -544,6 +538,7 @@ body {
     color: #a1aec4;
     font-size: 16px;
     line-height: 1.9;
+
     margin-bottom: 18px;
 }
 
@@ -565,6 +560,7 @@ body {
 .info-card {
     display: flex;
     align-items: center;
+
     gap: 18px;
     padding: 22px;
 }
@@ -575,6 +571,7 @@ body {
 .info-icon {
     width: 50px;
     height: 50px;
+
     flex-shrink: 0;
 
     display: flex;
@@ -596,12 +593,14 @@ body {
 .info-card h4 {
     font-size: 16px;
     line-height: 1.6;
+
     margin-top: 7px;
 }
 
 .info-card p {
     color: #94a3b8;
     font-size: 14px;
+
     margin-top: 5px;
 }
 
@@ -630,9 +629,6 @@ body {
     transition: 0.3s ease;
 }
 
-
-/* Tag Hover Effect */
-
 .about-tags span:hover {
     background: #2563eb33;
     border-color: #60a5fa;
@@ -653,6 +649,200 @@ body {
 }
 
 
+/* ==========================================
+   NEW SECTION - TECHNICAL SKILLS
+========================================== */
+
+.skills-section {
+    max-width: 1250px;
+
+    margin: auto;
+    padding: 90px 40px;
+}
+
+
+/* =========================
+   SKILLS GRID LAYOUT
+========================= */
+
+.skills-grid {
+
+    /* Three equal columns on desktop */
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* =========================
+   SKILL CARD DESIGN
+========================= */
+
+.skill-card {
+    padding: 28px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.05),
+        rgba(255, 255, 255, 0.02)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px #00000022;
+
+    transition: 0.3s ease;
+}
+
+
+/* Skill Card Hover Effect */
+
+.skill-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #60a5fa66;
+
+    box-shadow: 0 15px 35px #2563eb22;
+}
+
+
+/* Skill Category Heading */
+
+.skill-card h3 {
+    font-size: 19px;
+    line-height: 1.5;
+
+    margin: 15px 0 20px;
+}
+
+
+/* =========================
+   TECHNOLOGY TEXT TAGS
+========================= */
+
+.skill-tags {
+
+    /* Arrange skills in rows */
+
+    display: flex;
+
+    /* Move tags to next line if needed */
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+
+/* Individual Skill Tag */
+
+.skill-tags span {
+    display: inline-block;
+
+    max-width: 100%;
+
+    padding: 10px 13px;
+
+    background: #2563eb15;
+
+    border: 1px solid #60a5fa33;
+
+    border-radius: 8px;
+
+    color: #bfdbfe;
+    font-size: 13px;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+
+    transition: 0.3s ease;
+}
+
+
+/* Skill Tag Hover Effect */
+
+.skill-tags span:hover {
+    background: #2563eb33;
+
+    border-color: #60a5fa;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   CURRENTLY LEARNING CARD
+========================= */
+
+.learning-card {
+    margin-top: 30px;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        135deg,
+        #2563eb12,
+        #7c3aed12
+    );
+
+    border: 1px solid #a78bfa33;
+}
+
+
+/* Learning Card Label */
+
+.learning-card .card-label {
+    color: #a78bfa;
+}
+
+
+/* Learning Card Heading */
+
+.learning-card h3 {
+    font-size: 23px;
+
+    margin: 12px 0;
+}
+
+
+/* Learning Description */
+
+.learning-card p {
+    color: #94a3b8;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+
+/* Purple Learning Tags */
+
+.learning-tags span {
+    background: #7c3aed15;
+
+    border-color: #a78bfa44;
+
+    color: #ddd6fe;
+}
+
+
+/* Learning Tag Hover Effect */
+
+.learning-tags span:hover {
+    background: #7c3aed33;
+
+    border-color: #a78bfa;
+}
+
+
 /* =========================
    KEYBOARD ACCESSIBILITY
 ========================= */
@@ -664,7 +854,22 @@ a:focus-visible {
 
 
 /* ==========================================
-   RESPONSIVE DESIGN - TABLET
+   RESPONSIVE DESIGN - LARGE TABLETS
+========================================== */
+
+@media (max-width: 1050px) {
+
+    /* Two columns for technical skills */
+
+    .skills-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN - TABLETS
 ========================================== */
 
 @media (max-width: 900px) {
@@ -698,6 +903,13 @@ a:focus-visible {
     }
 
     .about-section {
+        padding: 60px 25px;
+    }
+
+
+    /* Technical Skills Section */
+
+    .skills-section {
         padding: 60px 25px;
     }
 }
@@ -748,11 +960,20 @@ a:focus-visible {
 }
 
 
+/* ==========================================
+   RESPONSIVE DESIGN - SMALL MOBILE
+========================================== */
+
 @media (max-width: 600px) {
+
+    /* Common Section Heading */
 
     .section-heading h2 {
         font-size: 32px;
     }
+
+
+    /* About Me Section */
 
     .about-card {
         padding: 20px;
@@ -775,6 +996,29 @@ a:focus-visible {
     .about-tags span {
         font-size: 12px;
     }
+
+
+    /* Technical Skills Section */
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-card {
+        padding: 20px;
+    }
+
+    .skill-card h3 {
+        font-size: 17px;
+    }
+
+    .skill-tags span {
+        font-size: 12px;
+    }
+
+    .learning-card h3 {
+        font-size: 20px;
+    }
 }
 
 
@@ -795,7 +1039,9 @@ a:focus-visible {
     .contact-btn:hover,
     .primary-btn:hover,
     .secondary-btn:hover,
-    .about-card:hover {
+    .about-card:hover,
+    .skill-card:hover,
+    .skill-tags span:hover {
         transform: none;
     }
 }
