@@ -63,9 +63,6 @@ body {
     justify-content: space-between;
 }
 
-
-/* Logo */
-
 .logo {
     color: white;
     font-size: 28px;
@@ -78,9 +75,6 @@ body {
     color: #38bdf8;
 }
 
-
-/* Navigation Links */
-
 .nav-links {
     display: flex;
     gap: 30px;
@@ -89,16 +83,11 @@ body {
 
 .nav-links a {
     position: relative;
-
     color: #b6c4e1;
     text-decoration: none;
     font-size: 15px;
-
     transition: 0.3s ease;
 }
-
-
-/* Navigation Underline Effect */
 
 .nav-links a::after {
     content: '';
@@ -124,9 +113,6 @@ body {
 .nav-links a:hover::after {
     width: 100%;
 }
-
-
-/* Contact Button */
 
 .contact-btn {
     display: inline-block;
@@ -175,9 +161,6 @@ body {
     min-width: 0;
 }
 
-
-/* Welcome Tag */
-
 .welcome-tag {
     display: inline-block;
     padding: 10px 16px;
@@ -192,9 +175,6 @@ body {
     letter-spacing: 2px;
 }
 
-
-/* Main Heading */
-
 .hero-content h1 {
     font-size: clamp(36px, 5vw, 65px);
     line-height: 1.2;
@@ -202,9 +182,6 @@ body {
     margin: 25px 0 15px;
     letter-spacing: -2px;
 }
-
-
-/* Gradient Name */
 
 .hero-content h1 span {
     display: block;
@@ -222,9 +199,6 @@ body {
     color: transparent;
 }
 
-
-/* Fixed Job Title */
-
 .hero-content h2 {
     font-size: 21px;
     font-weight: 500;
@@ -234,9 +208,6 @@ body {
 
     margin-top: 15px;
 }
-
-
-/* Professional Description */
 
 .hero-content p {
     max-width: 550px;
@@ -275,9 +246,6 @@ body {
     transition: 0.3s ease;
 }
 
-
-/* Primary Button */
-
 .primary-btn {
     background: linear-gradient(
         135deg, #2563eb, #7c3aed
@@ -286,26 +254,16 @@ body {
     box-shadow: 0 10px 30px #2563eb44;
 }
 
-
-/* Secondary Button */
-
 .secondary-btn {
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid #60a5fa66;
 }
 
-
-/* Button Hover Effects */
-
 .primary-btn:hover,
 .secondary-btn:hover {
     transform: translateY(-4px);
-
     box-shadow: 0 15px 35px #2563eb44;
 }
-
-
-/* Hero Tagline */
 
 .hero-tagline {
     margin-top: 40px;
@@ -334,9 +292,6 @@ body {
     border-radius: 50%;
 }
 
-
-/* Large Blue Circle */
-
 .circle-one {
     width: 75%;
     height: 75%;
@@ -345,16 +300,11 @@ body {
     left: 5%;
 
     background: linear-gradient(
-        145deg,
-        #2563eb,
-        #101e49
+        145deg, #2563eb, #101e49
     );
 
     box-shadow: 0 0 45px #2563eb22;
 }
-
-
-/* Purple Circle */
 
 .circle-two {
     width: 52%;
@@ -364,16 +314,11 @@ body {
     right: 0;
 
     background: linear-gradient(
-        145deg,
-        #8b5cf6,
-        #312e81
+        145deg, #8b5cf6, #312e81
     );
 
     opacity: 0.85;
 }
-
-
-/* Transparent Outline Circle */
 
 .circle-three {
     width: 85%;
@@ -385,9 +330,6 @@ body {
     border: 1px solid #93c5fd55;
 }
 
-
-/* Small Cyan Circle */
-
 .circle-four {
     width: 15%;
     height: 15%;
@@ -396,14 +338,9 @@ body {
     right: 4%;
 
     background: linear-gradient(
-        145deg,
-        #38bdf8,
-        #2563eb
+        145deg, #38bdf8, #2563eb
     );
 }
-
-
-/* Small Purple Circle */
 
 .circle-five {
     width: 8%;
@@ -441,9 +378,6 @@ body {
     color: #60a5fa;
 }
 
-
-/* Gradient Heading Line */
-
 .heading-line {
     width: 60px;
     height: 3px;
@@ -474,9 +408,6 @@ body {
     padding: 90px 40px;
 }
 
-
-/* About Grid Layout */
-
 .about-grid {
     display: grid;
 
@@ -485,9 +416,6 @@ body {
 
     gap: 25px;
 }
-
-
-/* Glass Card Design */
 
 .about-card {
     padding: 30px;
@@ -508,14 +436,9 @@ body {
 
 .about-card:hover {
     transform: translateY(-4px);
-
     border-color: #60a5fa66;
-
     box-shadow: 0 15px 35px #2563eb22;
 }
-
-
-/* Common Card Labels */
 
 .card-label {
     color: #60a5fa;
@@ -523,11 +446,6 @@ body {
     letter-spacing: 1.5px;
     font-weight: 600;
 }
-
-
-/* =========================
-   INTRODUCTION CARD
-========================= */
 
 .introduction-card h3 {
     font-size: 26px;
@@ -538,7 +456,6 @@ body {
     color: #a1aec4;
     font-size: 16px;
     line-height: 1.9;
-
     margin-bottom: 18px;
 }
 
@@ -546,11 +463,6 @@ body {
     font-size: 16px;
     margin: 25px 0 15px;
 }
-
-
-/* =========================
-   INFORMATION CARDS
-========================= */
 
 .about-info {
     display: grid;
@@ -560,13 +472,9 @@ body {
 .info-card {
     display: flex;
     align-items: center;
-
     gap: 18px;
     padding: 22px;
 }
-
-
-/* Information Icons */
 
 .info-icon {
     width: 50px;
@@ -587,27 +495,17 @@ body {
     border-radius: 12px;
 }
 
-
-/* Information Titles */
-
 .info-card h4 {
     font-size: 16px;
     line-height: 1.6;
-
     margin-top: 7px;
 }
 
 .info-card p {
     color: #94a3b8;
     font-size: 14px;
-
     margin-top: 5px;
 }
-
-
-/* =========================
-   LANGUAGE AND STRENGTH TAGS
-========================= */
 
 .about-tags {
     display: flex;
@@ -634,11 +532,6 @@ body {
     border-color: #60a5fa;
 }
 
-
-/* =========================
-   PERSONAL STRENGTHS
-========================= */
-
 .strengths-card {
     margin-top: 25px;
 }
@@ -649,26 +542,17 @@ body {
 }
 
 
-/* ==========================================
-   NEW SECTION - TECHNICAL SKILLS
-========================================== */
+/* =========================
+   TECHNICAL SKILLS SECTION
+========================= */
 
 .skills-section {
     max-width: 1250px;
-
     margin: auto;
     padding: 90px 40px;
 }
 
-
-/* =========================
-   SKILLS GRID LAYOUT
-========================= */
-
 .skills-grid {
-
-    /* Three equal columns on desktop */
-
     display: grid;
 
     grid-template-columns:
@@ -676,11 +560,6 @@ body {
 
     gap: 25px;
 }
-
-
-/* =========================
-   SKILL CARD DESIGN
-========================= */
 
 .skill-card {
     padding: 28px;
@@ -692,7 +571,6 @@ body {
     );
 
     border: 1px solid rgba(255, 255, 255, 0.1);
-
     border-radius: 18px;
 
     box-shadow: 0 10px 30px #00000022;
@@ -700,51 +578,26 @@ body {
     transition: 0.3s ease;
 }
 
-
-/* Skill Card Hover Effect */
-
 .skill-card:hover {
     transform: translateY(-5px);
-
     border-color: #60a5fa66;
-
     box-shadow: 0 15px 35px #2563eb22;
 }
-
-
-/* Skill Category Heading */
 
 .skill-card h3 {
     font-size: 19px;
     line-height: 1.5;
-
     margin: 15px 0 20px;
 }
 
-
-/* =========================
-   TECHNOLOGY TEXT TAGS
-========================= */
-
 .skill-tags {
-
-    /* Arrange skills in rows */
-
     display: flex;
-
-    /* Move tags to next line if needed */
-
     flex-wrap: wrap;
-
     gap: 10px;
 }
 
-
-/* Individual Skill Tag */
-
 .skill-tags span {
     display: inline-block;
-
     max-width: 100%;
 
     padding: 10px 13px;
@@ -752,7 +605,6 @@ body {
     background: #2563eb15;
 
     border: 1px solid #60a5fa33;
-
     border-radius: 8px;
 
     color: #bfdbfe;
@@ -764,14 +616,9 @@ body {
     transition: 0.3s ease;
 }
 
-
-/* Skill Tag Hover Effect */
-
 .skill-tags span:hover {
     background: #2563eb33;
-
     border-color: #60a5fa;
-
     transform: translateY(-2px);
 }
 
@@ -782,7 +629,6 @@ body {
 
 .learning-card {
     margin-top: 30px;
-
     padding: 35px;
 
     background: linear-gradient(
@@ -794,52 +640,285 @@ body {
     border: 1px solid #a78bfa33;
 }
 
-
-/* Learning Card Label */
-
 .learning-card .card-label {
     color: #a78bfa;
 }
 
-
-/* Learning Card Heading */
-
 .learning-card h3 {
     font-size: 23px;
-
     margin: 12px 0;
 }
 
-
-/* Learning Description */
-
 .learning-card p {
     color: #94a3b8;
-
     font-size: 15px;
     line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.learning-tags span {
+    background: #7c3aed15;
+    border-color: #a78bfa44;
+    color: #ddd6fe;
+}
+
+.learning-tags span:hover {
+    background: #7c3aed33;
+    border-color: #a78bfa;
+}
+
+
+/* =========================
+   FEATURED PROJECTS SECTION
+========================= */
+
+.projects-section {
+    max-width: 1250px;
+    margin: auto;
+    padding: 90px 40px;
+}
+
+.projects-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* Project Card */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.05),
+        rgba(255, 255, 255, 0.02)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px #00000022;
+
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: #60a5fa66;
+    box-shadow: 0 15px 40px #2563eb22;
+}
+
+
+/* Project Image Area */
+
+.project-image {
+    position: relative;
+
+    width: 100%;
+    height: 210px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.cloud-project {
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #1e3a8a,
+        #312e81
+    );
+}
+
+.web-project {
+    background: linear-gradient(
+        135deg,
+        #1e1b4b,
+        #312e81,
+        #4c1d95
+    );
+}
+
+.academic-project {
+    background: linear-gradient(
+        135deg,
+        #0c4a6e,
+        #172554,
+        #1e1b4b
+    );
+}
+
+
+/* Project Screenshots */
+
+.project-image img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: 1;
+
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+
+/* Project Placeholder */
+
+.project-placeholder {
+    text-align: center;
+    padding: 15px;
+}
+
+.project-number {
+    display: block;
+
+    font-size: 65px;
+    font-weight: 800;
+
+    color: #93c5fd;
+    opacity: 0.8;
+
+    letter-spacing: -3px;
+}
+
+.project-placeholder p {
+    color: #bfdbfe;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+
+/* Project Information */
+
+.project-content {
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+}
+
+.project-content h3 {
+    font-size: 21px;
+    line-height: 1.5;
+
+    margin: 12px 0 15px;
+
+    overflow-wrap: anywhere;
+}
+
+.project-description {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+
+/* Project Technology Tags */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
 
     margin-bottom: 25px;
 }
 
+.project-tags span {
+    padding: 7px 11px;
 
-/* Purple Learning Tags */
+    background: #2563eb15;
 
-.learning-tags span {
-    background: #7c3aed15;
+    border: 1px solid #60a5fa33;
+    border-radius: 7px;
 
-    border-color: #a78bfa44;
+    color: #bfdbfe;
+    font-size: 12px;
 
-    color: #ddd6fe;
+    overflow-wrap: anywhere;
+    max-width: 100%;
 }
 
 
-/* Learning Tag Hover Effect */
+/* Project Buttons */
 
-.learning-tags span:hover {
-    background: #7c3aed33;
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 
-    border-color: #a78bfa;
+    margin-top: auto;
+    padding-top: 20px;
+
+    border-top: 1px solid #ffffff15;
+}
+
+.project-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 15px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid #60a5fa55;
+    border-radius: 9px;
+
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.demo-btn {
+    background: linear-gradient(
+        135deg, #2563eb, #7c3aed
+    );
+
+    border: 1px solid transparent;
+    color: white;
+}
+
+a.project-btn:hover {
+    transform: translateY(-3px);
+    border-color: #60a5fa;
+    box-shadow: 0 8px 20px #2563eb33;
+}
+
+
+/* Disabled Project Links */
+
+.disabled-link {
+    opacity: 0.55;
+    cursor: not-allowed;
 }
 
 
@@ -853,28 +932,25 @@ a:focus-visible {
 }
 
 
-/* ==========================================
-   RESPONSIVE DESIGN - LARGE TABLETS
-========================================== */
+/* =========================
+   RESPONSIVE DESIGN
+   LARGE TABLETS
+========================= */
 
 @media (max-width: 1050px) {
 
-    /* Two columns for technical skills */
-
-    .skills-grid {
+    .skills-grid,
+    .projects-grid {
         grid-template-columns:
             repeat(2, minmax(0, 1fr));
     }
+
 }
 
 
-/* ==========================================
-   RESPONSIVE DESIGN - TABLETS
-========================================== */
+/* Tablets */
 
 @media (max-width: 900px) {
-
-    /* Hero Section */
 
     .hero {
         flex-direction: column;
@@ -895,29 +971,20 @@ a:focus-visible {
         width: min(320px, 85vw);
     }
 
-
-    /* About Me Section */
-
     .about-grid {
         grid-template-columns: 1fr;
     }
 
-    .about-section {
+    .about-section,
+    .skills-section,
+    .projects-section {
         padding: 60px 25px;
     }
 
-
-    /* Technical Skills Section */
-
-    .skills-section {
-        padding: 60px 25px;
-    }
 }
 
 
-/* ==========================================
-   RESPONSIVE DESIGN - MOBILE
-========================================== */
+/* Mobile Devices */
 
 @media (max-width: 768px) {
 
@@ -957,23 +1024,17 @@ a:focus-visible {
     .hero-tagline {
         letter-spacing: 2px;
     }
+
 }
 
 
-/* ==========================================
-   RESPONSIVE DESIGN - SMALL MOBILE
-========================================== */
+/* Small Mobile Devices */
 
 @media (max-width: 600px) {
-
-    /* Common Section Heading */
 
     .section-heading h2 {
         font-size: 32px;
     }
-
-
-    /* About Me Section */
 
     .about-card {
         padding: 20px;
@@ -997,9 +1058,6 @@ a:focus-visible {
         font-size: 12px;
     }
 
-
-    /* Technical Skills Section */
-
     .skills-grid {
         grid-template-columns: 1fr;
     }
@@ -1019,12 +1077,37 @@ a:focus-visible {
     .learning-card h3 {
         font-size: 20px;
     }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image {
+        height: 190px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .project-content h3 {
+        font-size: 19px;
+    }
+
+    .project-number {
+        font-size: 55px;
+    }
+
+    .project-btn {
+        font-size: 12px;
+    }
+
 }
 
 
-/* ==========================================
-   REDUCED MOTION ACCESSIBILITY
-========================================== */
+/* =========================
+   REDUCED MOTION
+========================= */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -1041,7 +1124,11 @@ a:focus-visible {
     .secondary-btn:hover,
     .about-card:hover,
     .skill-card:hover,
-    .skill-tags span:hover {
+    .skill-tags span:hover,
+    .project-card:hover,
+    .project-card:hover .project-image img,
+    a.project-btn:hover {
         transform: none;
     }
+
 }
