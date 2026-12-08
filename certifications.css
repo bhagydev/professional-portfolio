@@ -1,0 +1,117 @@
+/* Certifications Section */
+
+.certifications-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 90px 40px;
+}
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Certificate Card */
+
+.certificate-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px #00000022;
+    transition: 0.3s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa66;
+}
+
+.certificate-card h3 {
+    font-size: 23px;
+    color: #f1f5f9;
+    margin: 15px 0 10px;
+}
+
+.certificate-issuer {
+    color: #93c5fd;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.certificate-date {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.certificate-description {
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.certificate-status {
+    color: #4ade80;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Certificate Buttons */
+
+.certificate-links,
+.certificate-card .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #ffffff20;
+}
+
+.certificate-btn {
+    display: inline-block;
+    padding: 12px 18px;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    background: #ffffff08;
+    border: 1px solid #60a5fa44;
+    border-radius: 10px;
+}
+
+.certificate-primary {
+    color: white;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .certifications-section {
+        padding: 60px 25px;
+    }
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-card {
+        padding: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .certificate-card {
+        transition: none;
+    }
+
+    .certificate-card:hover {
+        transform: none;
+    }
+}

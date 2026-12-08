@@ -1131,4 +1131,241 @@ a:focus-visible {
         transform: none;
     }
 
+ /* =================================
+   REDUCED MOTION
+================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
 }
+
+
+ @media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+} /* Media block එක මෙතැනින් close වෙන්න ඕන */
+
+
+ 
+/* =================================
+   CERTIFICATIONS SECTION
+================================== */
+
+.certifications-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 90px 40px;
+}
+
+
+/* Certificates Grid */
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* Certificate Card */
+
+.certificate-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.05),
+        rgba(255, 255, 255, 0.02)
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px #00000022;
+
+    transition: 0.3s ease;
+}
+
+
+/* Card Hover Effect */
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa66;
+    box-shadow: 0 15px 35px #2563eb22;
+}
+
+
+/* Certificate Label */
+
+.certificate-card .card-label {
+    color: #60a5fa;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+/* Certificate Name */
+
+.certificate-card h3 {
+    font-size: 23px;
+    color: #f1f5f9;
+    margin: 15px 0 10px;
+}
+
+
+/* Issuing Organization */
+
+.certificate-issuer {
+    font-size: 16px;
+    color: #93c5fd;
+    margin-bottom: 10px;
+}
+
+
+/* Issued Date */
+
+.certificate-date {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+
+/* Certificate Description */
+
+.certificate-description {
+    font-size: 15px;
+    color: #94a3b8;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+/* Completion Status */
+
+.certificate-status {
+    display: inline-block;
+    color: #4ade80;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* Certificate Links Container */
+
+.certificate-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-top: auto;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+/* Certificate Buttons */
+
+.certificate-btn {
+    display: inline-block;
+    padding: 12px 18px;
+
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid #60a5fa44;
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+
+/* Primary Certificate Button */
+
+.certificate-primary {
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+
+    border: 1px solid transparent;
+}
+
+
+/* Button Hover Effect */
+
+.certificate-btn:hover {
+    transform: translateY(-3px);
+    border-color: #60a5fa;
+    box-shadow: 0 8px 20px #2563eb33;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .certifications-section {
+        padding: 60px 25px;
+    }
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-card {
+        padding: 22px;
+    }
+
+    .certificate-card h3 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .certificate-card,
+    .certificate-btn {
+        transition: none;
+    }
+
+    .certificate-card:hover,
+    .certificate-btn:hover {
+        transform: none;
+    }
+
+}
+
+/* END OF CERTIFICATIONS CSS */
