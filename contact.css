@@ -1,0 +1,183 @@
+ /* =================================
+   CONTACT SECTION
+================================== */
+
+.contact-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 90px 40px;
+    scroll-margin-top: 120px;
+}
+
+
+/* Contact Grid */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+
+/* Contact Card Design */
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+
+/* Card Hover Effect */
+
+.contact-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(96, 165, 250, 0.5);
+    box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+}
+
+
+/* Contact Icons */
+
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    border-radius: 14px;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+
+/* LinkedIn Icon */
+
+.linkedin-icon {
+    background: rgba(37, 99, 235, 0.15);
+    color: #60a5fa;
+}
+
+
+/* GitHub Icon */
+
+.github-icon {
+    background: rgba(255, 255, 255, 0.08);
+    color: #f1f5f9;
+}
+
+
+/* Email Icon */
+
+.email-icon {
+    background: rgba(124, 58, 237, 0.15);
+    color: #a78bfa;
+}
+
+
+/* Contact Card Heading */
+
+.contact-card h3 {
+    color: #f1f5f9;
+    font-size: 23px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+
+/* Contact Description */
+
+.contact-card p {
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* Contact Button */
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: auto;
+    padding: 12px 20px;
+    color: #93c5fd;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+
+/* Button Hover Effect */
+
+.contact-link:hover {
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+    border-color: transparent;
+}
+
+
+/* Tablet Responsive */
+
+@media (max-width: 1024px) {
+
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .contact-section {
+        padding: 60px 25px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-card {
+        padding: 25px;
+    }
+
+}
+
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact-card,
+    .contact-link {
+        transition: none;
+    }
+
+    .contact-card:hover {
+        transform: none;
+    }
+
+}
+
+/* END OF CONTACT SECTION */

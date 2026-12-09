@@ -1,0 +1,137 @@
+/* Completed Courses */
+
+.completed-courses {
+    margin: 15px 0 25px;
+}
+
+.completed-courses h4 {
+    color: #f1f5f9;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.course-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.course-list li {
+    list-style: none;
+    color: #4ade80;
+    font-size: 14px;
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+/* Course Progress */
+
+.course-progress {
+    margin: 15px 0 25px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.ongoing-status {
+    color: #fbbf24;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.progress-percentage {
+    color: #93c5fd;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Progress Bar */
+
+.progress-bar {
+    display: block;
+    width: 100%;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    display: block;
+    height: 100%;
+    background: linear-gradient(
+        90deg, #2563eb, #7c3aed
+    );
+    border-radius: 20px;
+}
+
+.progress-text {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* =================================
+   CV BUTTONS
+================================== */
+
+.cv-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* Common Button Design */
+
+.cv-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 25px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* View CV Button */
+
+.view-cv {
+    color: #ffffff;
+    background: linear-gradient(
+        135deg, #2563eb, #7c3aed
+    );
+    border: 1px solid transparent;
+}
+
+/* Download CV Button */
+
+.download-cv {
+    color: #bfdbfe;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(96, 165, 250, 0.4);
+}
+
+/* Hover Effect */
+
+.cv-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.2);
+}
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-buttons a {
+    padding: 13px 18px;
+    font-size: 14px;
+    white-space: nowrap;
+}
