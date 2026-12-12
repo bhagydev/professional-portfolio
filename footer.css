@@ -1,0 +1,158 @@
+/* =================================
+   FOOTER SECTION
+================================== */
+
+.portfolio-footer {
+    background: rgba(5, 8, 22, 0.7);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 50px 40px 25px;
+}
+
+
+/* Footer Container */
+
+.footer-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+/* Footer Brand */
+
+.footer-brand h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #f1f5f9;
+    margin-bottom: 12px;
+}
+
+.footer-brand h2 span {
+    color: #38bdf8;
+}
+
+.footer-brand p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-role {
+    margin-top: 5px;
+}
+
+
+/* Footer Navigation */
+
+.footer-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.footer-navigation a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-navigation a:hover {
+    color: #38bdf8;
+}
+
+
+/* Back to Top Button */
+
+.back-to-top {
+    display: inline-block;
+    padding: 13px 22px;
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    border-radius: 10px;
+    color: #93c5fd;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.back-to-top:hover {
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+}
+
+
+/* Copyright Section */
+
+.footer-bottom {
+    max-width: 1250px;
+    margin: 35px auto 0;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .portfolio-footer {
+        padding: 40px 25px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-navigation {
+        gap: 15px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+
+}
+
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .back-to-top,
+    .footer-navigation a {
+        transition: none;
+    }
+
+}
+
+/* END OF FOOTER SECTION */
